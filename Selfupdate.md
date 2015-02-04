@@ -1,5 +1,4 @@
-To update this repository with the latest LoopBack generated files, simply run
-`make` from the project root.
+To update this repository with the latest LoopBack generated files, run `make` from the project root.
 
 ```
 cd loopback-sandbox
