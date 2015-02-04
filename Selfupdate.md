@@ -1,6 +1,3 @@
-
-##How to update this repository
-
 To update this repository with the latest LoopBack generated files, simply run
 `make` from the project root.
 
