@@ -20,4 +20,3 @@ the following:
 
 [makefile]: https://github.com/strongloop/loopback-sandbox/blob/feature/selfupdate-script/Makefile
 [selfupdate-target]: https://github.com/strongloop/loopback-sandbox/blob/feature/selfupdate-script/Makefile#L6
-[wiki-issues]: https://github.com/strongloop/loopback/wiki/Issues
